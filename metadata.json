@@ -1,0 +1,6 @@
+{
+  "name": "Lạc Lạc AI",
+  "description": "Lạc Lạc AI — Người bạn robot AI cá nhân dành cho Samsung Galaxy Z Flip 5 với bộ sưu tập 30 kiểu mắt sống động, hỗ trợ AI Hybrid online và offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

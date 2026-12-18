@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Lạc Lạc AI</string>
+    <string name="brand_name">Nguyễn Duy Hiếu • VMC</string>
+    <string name="default_robot_name">Lạc Lạc</string>
+    <string name="default_wake_phrase">Lạc Lạc ơi</string>
+    <string name="notif_channel_robot_name">Dịch vụ Lạc Lạc AI</string>
+    <string name="notif_channel_robot_desc">Trạng thái nghe nền và lời nhắc từ Lạc Lạc AI</string>
+    <string name="notif_channel_reminder_name">Lời nhắc của Lạc Lạc AI</string>
+    <string name="notif_channel_reminder_desc">Thông báo công việc và nhắc nhở đã lên lịch</string>
+    <string name="fgs_listening_title">%1$s đang hoạt động</string>
+    <string name="fgs_listening_body">Micro sẵn sàng cho câu gọi đánh thức. Nhấn để mở hoặc tắt micro.</string>
+    <string name="fgs_standby_body">Chế độ chờ màn hình ngoài đang bật (micro đang tắt).</string>
+    <string name="action_mute_mic">Tắt micro</string>
+    <string name="action_unmute_mic">Bật micro</string>
+</resources>
